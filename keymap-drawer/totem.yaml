@@ -419,7 +419,7 @@ combos:
   k: ESC
   l: [asergo_layer_0]
 - p: [3, 13]
-  k: TAB
+  k: $
   l: [asergo_layer_0]
 - p: [33, 34]
   k: RET
@@ -430,8 +430,11 @@ combos:
 - p: [12, 3]
   k: Sft+Gui+T
   l: [asergo_layer_0]
-- p: [4, 14]
+- p: [3, 4]
   k: F13
+  l: [asergo_layer_0]
+- p: [4, 14]
+  k: '%'
   l: [asergo_layer_0]
 - p: [31, 37]
   k: {t: gaming_layer_3, h: toggle}
