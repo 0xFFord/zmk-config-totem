@@ -174,8 +174,11 @@
             layers = <0>;
         };
 
-        tab {
-            bindings = <&kp TAB>;
+        // Changed 2026-12-05 at the owner's request: T + R (positions 3 13)
+        // sends $. Was the tab combo (&kp TAB); Tab stays on the tap of
+        // positions 32 and 36.
+        dollar {
+            bindings = <&kp DOLLAR>;
             key-positions = <3 13>;
             layers = <0>;
         };
@@ -204,8 +207,18 @@
             layers = <0>;
         };
 
+        // Moved 2026-12-05 at the owner's request from F + G (positions
+        // 4 14) to T + F (positions 3 4).
         raycast {
             bindings = <&kp F13>;
+            key-positions = <3 4>;
+            layers = <0>;
+        };
+
+        // Added 2026-12-05 at the owner's request: F + G (positions 4 14)
+        // sends %. F + G was the raycast combo until the same day.
+        percent {
+            bindings = <&kp PERCENT>;
             key-positions = <4 14>;
             layers = <0>;
         };
