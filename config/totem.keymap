@@ -215,6 +215,16 @@
             layers = <0>;
         };
 
+        // Added 2026-12-17 at the owner's request: V + B (positions 24 25)
+        // sends F16, bound in macOS to the quick AI-prompt launcher.
+        // F16 rather than F14/F15: macOS can treat F14/F15 as display
+        // brightness down/up on external keyboards.
+        ai_prompt {
+            bindings = <&kp F16>;
+            key-positions = <24 25>;
+            layers = <0>;
+        };
+
         // Added 2026-12-05 at the owner's request: F + G (positions 4 14)
         // sends %. F + G was the raycast combo until the same day.
         percent {
