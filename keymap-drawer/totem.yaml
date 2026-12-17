@@ -433,6 +433,9 @@ combos:
 - p: [3, 4]
   k: F13
   l: [asergo_layer_0]
+- p: [24, 25]
+  k: F16
+  l: [asergo_layer_0]
 - p: [4, 14]
   k: '%'
   l: [asergo_layer_0]

@@ -426,10 +426,14 @@ path.combo {
 <text x="301" y="60" class="combo tap">F13</text>
 </g>
 <g class="combo combopos-27">
+<rect rx="6" ry="6" x="287" y="159" width="28" height="26" class="combo"/>
+<text x="301" y="172" class="combo tap">F16</text>
+</g>
+<g class="combo combopos-28">
 <rect rx="6" ry="6" x="316" y="80" width="28" height="26" class="combo"/>
 <text x="330" y="93" class="combo tap">%</text>
 </g>
-<g class="combo combopos-28">
+<g class="combo combopos-29">
 <path d="M706,222 l91,-11" class="combo"/>
 <path d="M706,222 l-91,11" class="combo"/>
 <rect rx="6" ry="6" x="692" y="209" width="28" height="26" class="combo"/>
@@ -437,17 +441,17 @@ path.combo {
 <text x="706" y="222" class="combo tap layer-activator"><tspan style="font-size: 64%">gaming_lay…</tspan></text>
 </a><text x="706" y="233" class="combo hold">toggle</text>
 </g>
-<g class="combo combopos-29">
+<g class="combo combopos-30">
 <rect rx="6" ry="6" x="745" y="183" width="28" height="26" class="combo"/>
 <text x="759" y="196" class="combo tap">+</text>
 </g>
-<g class="combo combopos-30">
+<g class="combo combopos-31">
 <path d="M356,196 l-19,-56" class="combo"/>
 <path d="M356,196 l19,56" class="combo"/>
 <rect rx="6" ry="6" x="342" y="183" width="28" height="26" class="combo"/>
 <text x="356" y="196" class="combo tap">RET</text>
 </g>
-<g class="combo combopos-31">
+<g class="combo combopos-32">
 <rect rx="6" ry="6" x="486" y="245" width="28" height="26" class="combo"/>
 <text x="500" y="258" class="combo tap">Gui+RET</text>
 </g>
