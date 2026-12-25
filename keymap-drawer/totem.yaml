@@ -351,7 +351,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  qwerty_gaming_layer_9: [TAB, Q, W, E, R, T, Y, U, I, O, LCTRL, A, S, D, F, G, H, J, K, L, ESC, LSHFT, Z, X, C, V, B, N, M, ',', ., /, LALT, qwerty_gaming_plus_layer_10,
+  qwerty_gaming_layer_9: [TAB, Q, X, E, R, T, Y, U, I, O, LCTRL, A, W, D, F, G, H, J, K, L, ESC, LSHFT, Z, S, C, V, B, N, M, ',', ., /, LALT, qwerty_gaming_plus_layer_10,
     SPACE, RET, BSPC, P]
   qwerty_gaming_plus_layer_10:
   - {t: asergo_layer_0, h: toggle}
@@ -374,12 +374,12 @@ layers:
   - F3
   - F4
   - F5
-  - {t: ▽, type: trans}
+  - '`'
   - {t: ▽, type: trans}
   - T
+  - {t: ▽, type: trans}
   - G
   - B
-  - '`'
   - F6
   - F7
   - F8
