@@ -115,7 +115,7 @@ def main() -> int:
     parser.add_argument(
         "--expected-layers",
         type=int,
-        default=9,
+        default=11,
         help="Expected number of keymap layers; 0 disables the count check.",
     )
     parser.add_argument("--quiet", action="store_true")

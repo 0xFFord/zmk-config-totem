@@ -239,6 +239,18 @@
             layers = <0 7>;
         };
 
+        // Added 2026-12-25 at the owner's request: outer left pinky key
+        // (position 20) + outer left thumb (position 32) turns on the QWERTY
+        // gaming layer. Mirror image of the 31 + 37 combo for gaming_layer_3.
+        // layers = <0> on purpose: in the game these keys are Shift and Ctrl,
+        // so the combo must be off there. To leave: hold position 33, tap
+        // position 0 (&to 0), same as leaving gaming_layer_3.
+        qwerty_gaming {
+            bindings = <&tog 9>;
+            key-positions = <20 32>;
+            layers = <0>;
+        };
+
         // layers = <0> added 2026-09-08: without it this combo is live on every
         // layer, including gaming layer 3.
         // Changed 2026-09-11 from &kp QUESTION to &kp PLUS at the owner's
@@ -385,6 +397,31 @@
         &to 0   &trans  &trans    &trans   &kp F16    &trans  &trans  &trans  &trans  &trans
 &trans  &to 7   &kp X   &kp F2    &kp F3   &kp F1     &trans  &trans  &trans  &trans  &trans  &trans
                         &kp LALT  &kp ESC  &kp TAB    &trans  &trans  &trans
+            >;
+        };
+
+        // Added 2026-12-25 at the owner's request: plain QWERTY for games with
+        // default WASD bindings. Only &kp and one &mo, no mod-taps, no combos.
+        // Uses all 38 keys. Turned on by positions 20 + 32 on layer 0.
+        qwerty_gaming_layer_9 {
+            bindings = <
+           &kp Q  &kp W  &kp E      &kp R   &kp T        &kp Y    &kp U     &kp I      &kp O    &kp P
+           &kp A  &kp S  &kp D      &kp F   &kp G        &kp H    &kp J     &kp K      &kp L    &kp SEMI
+&kp LSHFT  &kp Z  &kp X  &kp C      &kp V   &kp B        &kp N    &kp M     &kp COMMA  &kp DOT  &kp FSLH  &kp RSHFT
+                         &kp LCTRL  &mo 10  &kp SPACE    &kp RET  &kp BSPC  &kp ESC
+            >;
+        };
+
+        // Held from position 33 on layer 9. Numbers 1-4 and the exit (&to 0)
+        // sit where gaming_layer_3 / gaming_plus_layer_4 have them. A S D stay
+        // transparent so movement works while the layer is held.
+        // Must keep a higher index than layer 9, or layer 9 would cover it.
+        qwerty_gaming_plus_layer_10 {
+            bindings = <
+        &to 0   &kp N1   &kp N2   &kp N3     &kp N4    &kp N6  &kp N7  &kp N8  &kp N9  &kp N0
+        &trans  &trans   &trans   &trans     &kp N5    &kp F1  &kp F2  &kp F3  &kp F4  &kp F5
+&trans  &kp ESC  &kp TAB  &kp GRAVE  &kp LALT  &trans    &kp F6  &kp F7  &kp F8  &kp F9  &kp F10  &trans
+                          &trans   &trans     &trans    &trans  &trans  &trans
             >;
         };
     };
